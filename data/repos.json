@@ -1,0 +1,37 @@
+{
+  "baseUrl": "https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main",
+  "arch": "aarch64",
+  "cacheTtlMinutes": 10,
+  "repos": [
+    {
+      "name": "xodos-main",
+      "folder": "xodos-main",
+      "suite": "stable",
+      "components": ["main"]
+    },
+    {
+      "name": "xodos-x11",
+      "folder": "xodos-x11",
+      "suite": "x11",
+      "components": ["main"]
+    },
+    {
+      "name": "xodos-root",
+      "folder": "xodos-root",
+      "suite": "root",
+      "components": ["stable"]
+    },
+    {
+      "name": "xodos-glibc",
+      "folder": "xodos-glibc",
+      "suite": "glibc",
+      "components": ["main"]
+    },
+    {
+      "name": "xodos-tur",
+      "folder": "xodos-tur",
+      "suite": "tur-packages",
+      "components": ["tur", "tur-on-device", "tur-continuous"]
+    }
+  ]
+}

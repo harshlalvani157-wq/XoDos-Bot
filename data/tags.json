@@ -1,0 +1,53 @@
+[
+  {
+    "name": "install",
+    "aliases": ["setup"],
+    "content": [
+      "**Installing XoDos**",
+      "Placeholder: Add your XoDos installation steps and download links here.",
+      "",
+      "1. Download the latest XoDos release.",
+      "2. Run `pkg update && pkg upgrade` after first launch.",
+      "3. Edit `data/tags.json` to customize this message."
+    ]
+  },
+  {
+    "name": "repo",
+    "aliases": ["repos", "apt", "sources"],
+    "content": [
+      "**XoDos APT Repositories**",
+      "Add these lines to your `sources.list` (or `sources.list.d/`):",
+      "```",
+      "deb [trusted=yes] https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-main stable main",
+      "deb [trusted=yes] https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-x11 x11 main",
+      "deb [trusted=yes] https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-root root stable",
+      "deb [trusted=yes] https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-glibc glibc main",
+      "deb [trusted=yes] https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-tur tur-packages tur tur-on-device tur-continuous",
+      "```"
+    ]
+  },
+  {
+    "name": "help",
+    "aliases": ["support"],
+    "content": [
+      "**XoDos Support**",
+      "Placeholder: Describe how to get help in the XoDos community.",
+      "",
+      "- Use `/pkg <name>` to inspect a package.",
+      "- Use `/search <query>` to search packages.",
+      "- Please include your device model, Android version, and full error output when asking for help."
+    ]
+  },
+  {
+    "name": "rules",
+    "aliases": ["rule"],
+    "content": [
+      "**XoDos Community Rules**",
+      "Placeholder: Edit `data/tags.json` with your server rules.",
+      "",
+      "1. Be respectful to everyone.",
+      "2. Keep discussions on-topic in the appropriate channels.",
+      "3. No spam, harassment, or malicious links."
+    ]
+  }
+]
