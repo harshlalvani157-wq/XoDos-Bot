@@ -13,6 +13,7 @@ const getUser = db
     .prepare();
 
 @ApplyOptions<Command.Options>({
+    enabled: false,
     description: 'Check your current activity points',
     runIn: ['GUILD_TEXT'],
     aliases: ['balance', 'bal', 'pts', 'level'],
