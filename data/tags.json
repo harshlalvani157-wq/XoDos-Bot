@@ -1,7 +1,7 @@
 [
   {
     "name": "install ark",
-    "aliases": ["setup"],
+    "aliases": ["setup ark"],
     "content": [
       "**Steps to install XoDos-ark**",
       "Placeholder: Add your XoDos installation steps and download links here.",
