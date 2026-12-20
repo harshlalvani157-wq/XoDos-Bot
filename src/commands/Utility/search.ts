@@ -11,23 +11,24 @@ import { reply } from '@sapphire/plugin-editable-commands';
 export class SearchCommand extends Command {
     public override async messageRun(message: Message<true>, args: Args) {
         const query = await args.rest('string');
-        const embed = await this.buildEmbed(query);
-        return reply(message, { embeds: [embed] });
+        const payload = await this.buildReply(query);
+        return reply(message, payload);
     }
 
     public override async chatInputRun(interaction: ChatInputCommandInteraction) {
         const query = interaction.options.getString('query', true);
         const repo = interaction.options.getString('repo') ?? undefined;
 
-        const embed = await this.buildEmbed(query, repo);
-        return interaction.reply({ embeds: [embed] });
+        await interaction.deferReply();
+        const payload = await this.buildReply(query, repo);
+        return interaction.editReply(payload);
     }
 
-    private async buildEmbed(query: string, repo?: string) {
+    private async buildReply(query: string, repo?: string) {
         const results = await searchPackages(query, repo, 15);
 
         if (!results.length) {
-            throw `No packages found matching \`${query}\`${repo ? ` in \`${repo}\`` : ''}.`;
+            return { content: `No packages found matching \`${query}\`${repo ? ` in \`${repo}\`` : ''}.` };
         }
 
         const lines = results.map((pkg) => {
@@ -36,11 +37,13 @@ export class SearchCommand extends Command {
             return `• **${pkg.name}** (\`${pkg.version}\`, *${pkg.repo}*) — ${shortDesc}`;
         });
 
-        return new EmbedBuilder()
+        const embed = new EmbedBuilder()
             .setColor(0x5865F2)
             .setTitle(`Package search for '${query}'`)
-            .setDescription(lines.join('\n'))
+            .setDescription(lines.join('\n').slice(0, 4096))
             .setFooter({ text: `XoDos Packages • Showing ${results.length} result${results.length === 1 ? '' : 's'}` });
+
+        return { embeds: [embed] };
     }
 
     public override registerApplicationCommands(registry: Command.Registry) {
