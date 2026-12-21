@@ -1,5 +1,5 @@
 {
-  "baseUrl": "https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main",
+  "baseUrl": "https://huggingface.co/datasets/XoDosapp/xodos2-packages/resolve/main",
   "arch": "aarch64",
   "cacheTtlMinutes": 10,
   "repos": [
@@ -32,6 +32,12 @@
       "folder": "xodos-tur",
       "suite": "tur-packages",
       "components": ["tur", "tur-on-device", "tur-continuous"]
+    },
+    {
+      "name": "xodos-custom",
+      "folder": "xodos-custom",
+      "suite": "custom",
+      "components": ["main"]
     }
   ]
 }

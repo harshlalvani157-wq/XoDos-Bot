@@ -38,13 +38,13 @@ test('Packages parser parses Debian control format with continuation lines', () 
     assert.match(entries[0].get('Description'), /Second paragraph\./);
 
     const parsed = parsePackagesIndex(sample, {
-        baseUrl: 'https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main',
+        baseUrl: 'https://huggingface.co/datasets/XoDosapp/xodos2-packages/resolve/main',
         repoName: 'xodos-main',
         folder: 'xodos-main',
         component: 'main'
     });
     assert.equal(parsed.length, 2);
-    assert.equal(parsed[0].downloadUrl, 'https://huggingface.co/datasets/xodiosx/xodos-packages/resolve/main/xodos-main/pool/main/n/neovim/neovim_0.10.2_aarch64.deb');
+    assert.equal(parsed[0].downloadUrl, 'https://huggingface.co/datasets/XoDosapp/xodos2-packages/resolve/main/xodos-main/pool/main/n/neovim/neovim_0.10.2_aarch64.deb');
     assert.equal(parsed[1].name, 'git');
 });
 
