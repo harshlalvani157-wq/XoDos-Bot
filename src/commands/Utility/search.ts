@@ -1,7 +1,9 @@
 import { Args, Command } from '@sapphire/framework';
 import { ApplyOptions } from '@sapphire/decorators';
 import { EmbedBuilder, type ChatInputCommandInteraction, type Message } from 'discord.js';
-import { searchPackages } from '#lib/pkg';
+import { getRepoChoices, searchPackages } from '#lib/pkg';
+
+const repoChoices = await getRepoChoices();
 import { reply } from '@sapphire/plugin-editable-commands';
 
 @ApplyOptions<Command.Options>({
@@ -62,6 +64,7 @@ export class SearchCommand extends Command {
                         .setName('repo')
                         .setDescription('Optional repository filter')
                         .setRequired(false)
+                        .addChoices(...repoChoices)
                 )
         );
     }

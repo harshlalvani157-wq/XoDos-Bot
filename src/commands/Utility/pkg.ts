@@ -10,7 +10,9 @@ import {
     type ChatInputCommandInteraction,
     type Message
 } from 'discord.js';
-import { findPackage, getPackageIndex } from '#lib/pkg';
+import { findPackage, getPackageIndex, getRepoChoices } from '#lib/pkg';
+
+const repoChoices = await getRepoChoices();
 import { closest } from 'fastest-levenshtein';
 import { getBytes } from '#lib/utils';
 import { send } from '@sapphire/plugin-editable-commands';
@@ -43,8 +45,9 @@ export class PackageCommand extends Command {
         const name = interaction.options.getString('name', true);
         const repo = interaction.options.getString('repo') ?? undefined;
 
+        await interaction.deferReply();
         const payload = await this.buildReply(name, repo);
-        return interaction.reply(payload);
+        return interaction.editReply(payload);
     }
 
     public override async autocompleteRun(interaction: AutocompleteInteraction) {
@@ -137,8 +140,9 @@ export class PackageCommand extends Command {
                 .addStringOption((option) =>
                     option
                         .setName('repo')
-                        .setDescription('Optional repository filter (e.g. xodos-main, xodos-x11)')
+                        .setDescription('Optional repository filter')
                         .setRequired(false)
+                        .addChoices(...repoChoices)
                 )
         );
     }

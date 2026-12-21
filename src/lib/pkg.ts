@@ -48,6 +48,17 @@ export async function loadReposConfig(): Promise<ReposConfig> {
 }
 
 /**
+ * Return Discord slash-command choice objects for all configured repositories.
+ */
+export async function getRepoChoices(): Promise<Array<{ name: string; value: string }>> {
+    const config = await loadReposConfig();
+    return config.repos.slice(0, 25).map((repo) => ({
+        name: repo.name,
+        value: repo.name
+    }));
+}
+
+/**
  * Parse a Debian control `Packages` file into a list of raw field maps.
  * Fields are `Key: value`; lines starting with a space or tab continue the previous field;
  * entries are separated by blank lines.
