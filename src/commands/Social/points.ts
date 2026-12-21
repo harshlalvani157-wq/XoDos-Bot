@@ -50,16 +50,4 @@ export class PointsCommand extends Command {
             `${self ? 'You' : 'They'} need **${nextLevel.toLocaleString()}** bits for the next level (**${nextPoints}** more to go!)`
         ].join('\n');
     }
-
-    public override registerApplicationCommands(registry: Command.Registry) {
-        registry.registerChatInputCommand(builder => builder
-            .setName(this.name)
-            .setDescription(this.description)
-            .addUserOption(option => option
-                .setName('user')
-                .setDescription('The user to check the points of')
-                .setRequired(false)
-            )
-        );
-    }
 }
