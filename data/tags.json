@@ -4,8 +4,6 @@
     "aliases": ["iark"],
     "content": [
       "**Steps to install XoDos-ark**",
-      "Placeholder: Add your XoDos installation steps and download links here.",
-      "",
       "1. Download the latest XoDos-ark release from link -- [Download apk](https://api.github.com/repos/xodiosx/XoDos-Ark/releases/latest)",
       "2. install the downloaded apk ",
       "3. open the app after installing and run **'apt update'** command in native or in proot or what you use. "
