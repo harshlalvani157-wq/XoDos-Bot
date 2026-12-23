@@ -68,7 +68,7 @@
     ]
   },
   {
-    "name": "phantom-disable",
+    "name": "phantom",
     "description": "How to disable Android Phantom Process Killer (ADB, Brevent, Android 14+)",
     "reply": [
       "**How to Disable Android Phantom Process Killer**",
