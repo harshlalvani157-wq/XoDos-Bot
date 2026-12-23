@@ -22,8 +22,8 @@ export class InstallCommand extends Command {
     }
 
     public override async chatInputRun(interaction: ChatInputCommandInteraction) {
-        const version = (interaction.options.getString('version') ?? 'ark').toLowerCase();
-        const payload = await this.buildInstallReply(version);
+        const option = (interaction.options.getString('option') ?? 'ark').toLowerCase();
+        const payload = await this.buildInstallReply(option);
         return interaction.reply(payload);
     }
 
@@ -51,7 +51,7 @@ export class InstallCommand extends Command {
                 .setDescription(this.description)
                 .addStringOption((option) =>
                     option
-                        .setName('version')
+                        .setName('option')
                         .setDescription('Which XoDos version to install (defaults to Ark)')
                         .setRequired(false)
                         .addChoices(

@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "name": "github",
+    "description": "Get XoDos GitHub & package repository links (defaults to XoDos-Ark)",
+    "optionName": "option",
+    "optionDescription": "Choose a repository (defaults to Ark)",
+    "reply": [
+      "**XoDos-Ark GitHub Repository**",
+      "https://github.com/xodiosx/XoDos-Ark"
+    ],
+    "choices": [
+      {
+        "name": "Ark (Default)",
+        "value": "ark",
+        "reply": [
+          "**XoDos-Ark GitHub Repository**",
+          "https://github.com/xodiosx/XoDos-Ark"
+        ]
+      },
+      {
+        "name": "Re",
+        "value": "re",
+        "reply": [
+          "**XoDos-Re (XoDos2) GitHub Repository**",
+          "https://github.com/xodiosx/XoDos2"
+        ]
+      },
+      {
+        "name": "XoDos 6.0.0",
+        "value": "6.0.0",
+        "reply": [
+          "**XoDos 6.0.0 GitHub Repository**",
+          "https://github.com/xodiosx/XoDos"
+        ]
+      },
+      {
+        "name": "Website",
+        "value": "website",
+        "reply": [
+          "**XoDos-Ark Website Repository**",
+          "https://github.com/harshlalvani157-wq/xodos-ark.web"
+        ]
+      },
+      {
+        "name": "Ark Packages (Hugging Face)",
+        "value": "packages",
+        "reply": [
+          "**XoDos Packages Dataset (Hugging Face)**",
+          "https://huggingface.co/datasets/XoDosapp/xodos2-packages"
+        ]
+      }
+    ]
+  }
+]
