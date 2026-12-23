@@ -34,11 +34,27 @@
         ]
       },
       {
-        "name": "Website",
+        "name": "Ark Website",
         "value": "website",
         "reply": [
           "**XoDos-Ark Website Repository**",
           "https://github.com/harshlalvani157-wq/xodos-ark.web"
+        ]
+      },
+      {
+        "name": "XoDos Re Website",
+        "value": "re-website",
+        "reply": [
+          "**XoDos Re Website Repository**",
+          "https://github.com/KarysDeveloper/xodos2.Rebirth"
+        ]
+      },
+      {
+        "name": "XoDos 6.0.0 Website",
+        "value": "6-website",
+        "reply": [
+          "**XoDos 6.0.0 Website Repository**",
+          "https://github.com/KarysDeveloper/xodos.web"
         ]
       },
       {
