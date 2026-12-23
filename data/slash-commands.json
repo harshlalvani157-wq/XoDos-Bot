@@ -74,11 +74,11 @@
       "**How to Disable Android Phantom Process Killer**",
       "Android 12+ kills background processes (like XoDos/Termux) with `[Process completed (signal 9)]`. Use any method below:",
       "",
-      "**1. Android 14+ (Easiest — No Commands Needed)**",
+      "**1. Android 14 & 14+ (Extra step)**",
       "• Open **Settings → Developer Options**",
       "• Enable **Disable child process restrictions**",
       "",
-      "**2. Using ADB (PC or Wireless ADB)**",
+      "**2. Using ADB (PC or Wireless ADB, Also remember your phone should connect with wifi or with hotspot of another phone)**",
       "```bash",
       "adb shell \"/system/bin/device_config set_sync_disabled_for_tests persistent\"",
       "adb shell \"/system/bin/device_config put activity_manager max_phantom_processes 2147483647\"",
@@ -87,14 +87,19 @@
       "",
       "**3. Using Brevent App (No PC Needed)**",
       "1. Install **Brevent**, enable **Wireless Debugging**, and pair Brevent.",
-      "2. Open Brevent → **Exec Command** and run:",
+      "2. Open Brevent → **Open drawer** → **Exec Command** and run or paste:",
       "```bash",
       "device_config set_sync_disabled_for_tests persistent",
       "device_config put activity_manager max_phantom_processes 2147483647",
       "settings put global settings_enable_monitor_phantom_procs false",
       "```",
       "",
-      "⚠️ **Note:** Restarting or powering off your phone can re-enable the Phantom Process Killer—if that happens, repeat the steps above."
+      "⚠️ **Note:** Restarting or powering off your phone can re-enable the Phantom Process Killer—if that happens, repeat the steps above.",
+      "",
+      "Want to go deep see of it? Here is a detailed guide made by an open source contributor:",
+      "Guide: https://github.com/agnostic-apollo/Android-Docs/blob/master/en/docs/apps/processes/phantom-cached-and-empty-processes.md#commands-to-disable-phantom-process-killing-and-tldr",
+      "",
+      "**Huge Thanks to Termux server for this guide**"
     ]
   }
 ]
