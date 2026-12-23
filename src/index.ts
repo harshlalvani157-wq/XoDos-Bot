@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import '@sapphire/plugin-editable-commands/register';
 
-import { container, SapphireClient } from '@sapphire/framework';
+import { ApplicationCommandRegistries, container, RegisterBehavior, SapphireClient } from '@sapphire/framework';
 import { GatewayIntentBits } from 'discord.js';
 import { readTagsFile } from '#lib/tags';
 import { startHealthServer } from '#lib/health';
@@ -25,6 +25,8 @@ try {
 const healthServer = await startHealthServer(() => client.isReady());
 
 // 3. Initialize and start Discord bot
+ApplicationCommandRegistries.setDefaultBehaviorWhenNotIdentical(RegisterBehavior.BulkOverwrite);
+
 const client = new SapphireClient({
     defaultPrefix: process.env.PREFIX || '!',
     intents: [
