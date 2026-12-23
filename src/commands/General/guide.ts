@@ -11,6 +11,7 @@ import {
 } from 'discord.js';
 
 @ApplyOptions<Command.Options>({
+    enabled: false,
     description: 'Open the interactive XoDos installation & help guide menu',
     aliases: ['guides', 'g']
 })
@@ -49,13 +50,5 @@ export class GuideCommand extends Command {
 
         const row = new ActionRowBuilder<StringSelectMenuBuilder>().addComponents(menu);
         return { embeds: [embed], components: [row] };
-    }
-
-    public override registerApplicationCommands(registry: Command.Registry) {
-        registry.registerChatInputCommand((builder) =>
-            builder
-                .setName(this.name)
-                .setDescription(this.description)
-        );
     }
 }
