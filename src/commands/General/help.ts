@@ -5,6 +5,7 @@ import { codeBlock } from '@sapphire/utilities';
 import { reply } from '@sapphire/plugin-editable-commands';
 
 @ApplyOptions<Command.Options>({
+    enabled: false,
     description: 'View command help',
     aliases: ['h', 'command', 'commands', 'cmd'],
     preconditions: ['NotGeneral']
