@@ -27,7 +27,11 @@
     "description": "Steps to install XoDos 6.0.0",
     "content": [
       "**Steps to install XoDos 6.0.0**",
-      "Placeholder: Edit `data/guides.json` to add your XoDos 6.0.0 download link and steps here."
+      "1. Download the apk from this link -- [Download apk](https://github.com/xodiosx/XoDos/releases/download/v6.0.0/XoDos-6.0.0-full_arm64-v8a.apk)" ,
+      "2. install apk and done" , 
+
+    "---", 
+      "cant indtall it due termux inatalled no worry backup your termux data if you want temrux in future then Delete termux apk and try to install again" ,
     ]
   }
 ]
