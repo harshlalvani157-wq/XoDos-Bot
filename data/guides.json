@@ -31,7 +31,8 @@
       "2. install apk and done" , 
 
     "---", 
-      "⚠️ cant install it due termux inatalled no worry backup your termux data if you want, temrux in future then Delete termux apk __{ suggestion : Xodos 6.0.0 is already a termux so after backup you can install your data in to XoDos To use it as a termux }__ after that try to install XoDos again"
+      "⚠️📢 **Note :** __if user have termux installed then XoDos 6.0.0 wont be installed because both app have same **Package name** is same so android detects that ut alredy installed so , To use XoDos 6.0.0 you have to uninstall termux__ " ,
+      "**Tip if you dont wont to lose the Data in termux you can backup it and if you want to use XoDos 6.0.0 && Termux both then extrct you backuped data from termux in XoDos 6.0.0 bevause its alredy a Termux so you can use termux Too."
     ]
   }
 ]
